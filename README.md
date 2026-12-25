@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sandeep7O1/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Sandeep7O1/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Sandeep7O1/LeetCode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Sandeep7O1/LeetCode/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Sandeep7O1/LeetCode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -128,10 +130,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sandeep7O1/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sandeep7O1/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Union-Find
 |  |
