@@ -11,33 +11,24 @@
 class Solution {
 public:
     ListNode* removeNthFromEnd(ListNode* head, int n) {
-        int cnt = 0;
-        ListNode* temp = head;
+        ListNode dummy(0);
+        dummy.next= head;
 
-        while(temp != NULL){
-            cnt++;
-            temp = temp->next;
-        }
+        ListNode* front= & dummy;
+        ListNode* rear = & dummy;
 
-        if(n == cnt) return head->next;
-
-        ListNode* front = head;
-
-        int move = cnt -n;
-
-        while(move !=0){
-            move--;
-            if(move == 0){
-                ListNode* temp2 = front->next;
-                front->next = temp2->next;
-                delete(temp2);
-                return head;
-            }
-
+        for(int i= 0; i<=n; i++){
             front = front->next;
-
+        }
+        while(front != NULL){
+            front = front->next;
+            rear = rear->next;
         }
 
-        return head;
+        ListNode* temp = rear->next;
+        rear->next = temp->next;
+        delete(temp);
+
+        return dummy.next;
     }
 };
