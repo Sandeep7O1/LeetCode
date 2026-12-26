@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Sandeep7O1/LeetCode/tree/master/0078-subsets) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sandeep7O1/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sandeep7O1/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1260-shift-2d-grid](https://github.com/Sandeep7O1/LeetCode/tree/master/1260-shift-2d-grid) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Sandeep7O1/LeetCode/tree/master/0078-subsets) |
 | [0672-bulb-switcher-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Sandeep7O1/LeetCode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -202,4 +204,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Sandeep7O1/LeetCode/tree/master/0141-linked-list-cycle) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Sandeep7O1/LeetCode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
