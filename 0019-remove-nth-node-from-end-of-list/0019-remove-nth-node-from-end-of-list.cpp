@@ -1,0 +1,43 @@
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     ListNode *next;
+ *     ListNode() : val(0), next(nullptr) {}
+ *     ListNode(int x) : val(x), next(nullptr) {}
+ *     ListNode(int x, ListNode *next) : val(x), next(next) {}
+ * };
+ */
+class Solution {
+public:
+    ListNode* removeNthFromEnd(ListNode* head, int n) {
+        int cnt = 0;
+        ListNode* temp = head;
+
+        while(temp != NULL){
+            cnt++;
+            temp = temp->next;
+        }
+
+        if(n == cnt) return head->next;
+
+        ListNode* front = head;
+
+        int move = cnt -n;
+
+        while(move !=0){
+            move--;
+            if(move == 0){
+                ListNode* temp2 = front->next;
+                front->next = temp2->next;
+                delete(temp2);
+                return head;
+            }
+
+            front = front->next;
+
+        }
+
+        return head;
+    }
+};
