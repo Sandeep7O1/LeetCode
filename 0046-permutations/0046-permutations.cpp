@@ -1,35 +1,25 @@
 class Solution {
 public:
-    vector< vector<int>> result;
-    unordered_set<int> st;
+    vector< vector< int>> result;
     int n;
-
-    void solve(vector<int>& nums, vector<int> & temp){
-        if(temp.size() == n){
-            result.push_back(temp);
+    
+    void solve(vector<int> & nums, int idx){
+        if(idx == n){
+            result.push_back(nums);
             return;
         }
 
-        for(int i=0; i< nums.size(); i++){
-            if(st.find(nums[i]) == st.end()){
+        for(int i = idx; i<n; i++){
+            swap(nums[i], nums[idx]);
+            solve(nums, idx+1);
 
-                temp.push_back(nums[i]);
-                st.insert(nums[i]);
-                
-                solve(nums, temp);
-
-                temp.pop_back();
-                st.erase(nums[i]);
-
-            }
+            swap(nums[i], nums[idx]);
         }
     }
-
     vector<vector<int>> permute(vector<int>& nums) {
-        n= nums.size();
-        vector<int> temp;
+        n = nums.size();
 
-        solve(nums, temp);
+        solve(nums, 0);
 
         return result;
     }
