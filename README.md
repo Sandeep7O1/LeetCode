@@ -142,11 +142,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/Sandeep7O1/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sandeep7O1/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/Sandeep7O1/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sandeep7O1/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Union-Find
@@ -217,4 +219,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Sandeep7O1/LeetCode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Sandeep7O1/LeetCode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Sandeep7O1/LeetCode/tree/master/0078-subsets) |
+## Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Sandeep7O1/LeetCode/tree/master/0226-invert-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Sandeep7O1/LeetCode/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
