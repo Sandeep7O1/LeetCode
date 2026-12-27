@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Sandeep7O1/LeetCode/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/Sandeep7O1/LeetCode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Sandeep7O1/LeetCode/tree/master/0078-subsets) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sandeep7O1/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sandeep7O1/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -211,5 +212,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Sandeep7O1/LeetCode/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/Sandeep7O1/LeetCode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Sandeep7O1/LeetCode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
