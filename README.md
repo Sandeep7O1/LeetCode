@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Sandeep7O1/LeetCode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Sandeep7O1/LeetCode/tree/master/0078-subsets) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sandeep7O1/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0200-number-of-islands](https://github.com/Sandeep7O1/LeetCode/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/Sandeep7O1/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sandeep7O1/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1260-shift-2d-grid](https://github.com/Sandeep7O1/LeetCode/tree/master/1260-shift-2d-grid) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Sandeep7O1/LeetCode/tree/master/0200-number-of-islands) |
 | [1260-shift-2d-grid](https://github.com/Sandeep7O1/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/Sandeep7O1/LeetCode/tree/master/1301-number-of-paths-with-max-score) |
 ## Math
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Sandeep7O1/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Sandeep7O1/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sandeep7O1/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
@@ -159,12 +162,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Sandeep7O1/LeetCode/tree/master/0102-binary-tree-level-order-traversal) |
+| [0200-number-of-islands](https://github.com/Sandeep7O1/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Sandeep7O1/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sandeep7O1/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Sandeep7O1/LeetCode/tree/master/0200-number-of-islands) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sandeep7O1/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Number Theory
 |  |
