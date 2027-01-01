@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Sandeep7O1/LeetCode/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/Sandeep7O1/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sandeep7O1/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0695-max-area-of-island](https://github.com/Sandeep7O1/LeetCode/tree/master/0695-max-area-of-island) |
 | [1260-shift-2d-grid](https://github.com/Sandeep7O1/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/Sandeep7O1/LeetCode/tree/master/1288-remove-covered-intervals) |
 | [1301-number-of-paths-with-max-score](https://github.com/Sandeep7O1/LeetCode/tree/master/1301-number-of-paths-with-max-score) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Sandeep7O1/LeetCode/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/Sandeep7O1/LeetCode/tree/master/0695-max-area-of-island) |
 | [1260-shift-2d-grid](https://github.com/Sandeep7O1/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/Sandeep7O1/LeetCode/tree/master/1301-number-of-paths-with-max-score) |
 ## Math
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Sandeep7O1/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Sandeep7O1/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/0672-bulb-switcher-ii) |
+| [0695-max-area-of-island](https://github.com/Sandeep7O1/LeetCode/tree/master/0695-max-area-of-island) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sandeep7O1/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
@@ -170,11 +173,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Sandeep7O1/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Sandeep7O1/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/Sandeep7O1/LeetCode/tree/master/0672-bulb-switcher-ii) |
+| [0695-max-area-of-island](https://github.com/Sandeep7O1/LeetCode/tree/master/0695-max-area-of-island) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sandeep7O1/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Sandeep7O1/LeetCode/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/Sandeep7O1/LeetCode/tree/master/0695-max-area-of-island) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sandeep7O1/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Number Theory
 |  |
